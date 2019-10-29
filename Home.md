@@ -26,7 +26,7 @@ Here’s what it looks like for students:
 
 
 
-#**What we want to do:**
+# **What we want to do:**
 
 ## **Make Lectures more Accessible**
 Make learning more accessible to students with learning disabilities, or sensory impairments.
