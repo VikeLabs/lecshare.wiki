@@ -26,21 +26,20 @@ Here’s what it looks like for students:
 
 
 
-## **What we want to do:**
+#**What we want to do:**
 
-# **Make Lectures more Accessible**
+## **Make Lectures more Accessible**
 Make learning more accessible to students with learning disabilities, or sensory impairments.
 Make it frictionless for Professors to serve students who face these challenges.
 
-# **Make Lectures More Effective**
+## **Make Lectures More Effective**
 Make it easier for students to review lecture material after lectures. 
 Make it easier for students to review course content and build up a deep understanding of critical concepts.
 
-Reaching Parity With Online-Only institutions 
-Make it easy for institutions to create, maintain, and distribute their own online learning content to remote students.
-Give Universities a way to protect against platforms like Coursera or Udemy.
+##Reaching Parity With Online-Only institutions 
+Make it easy for institutions to create, maintain, and distribute their own online learning content to remote students. Give Universities a way to protect against platforms like Coursera or Udemy.
 
-Additional Details
+##Additional Details
 In the top left hand corner of this Figma prototype, there is a comment icon, click it to see the comments I have made on each piece of the mock up: https://www.figma.com/proto/5mq1w6hccVFKu3lER9oGkf/Lecshure?node-id=1%3A2&viewport=471%2C375%2C0.4123893678188324&scaling=min-zoom
 
 Some comments have links to code/designs that I like for each component. 
@@ -56,5 +55,4 @@ Add comments to the lecture
 As a student I want to
 Review lectures
 Control the playback speed of lectures
-Double-click a piece of text and have the audio begin playing from there
 See the text highlighted as the audio play over that section so that I can follow along with the lecture.
