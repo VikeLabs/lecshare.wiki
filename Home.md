@@ -1,6 +1,6 @@
 Welcome to the lecshure-main wiki!
 
-### Lecshare:
+# Lecshare:
 
 ## Problem
 
