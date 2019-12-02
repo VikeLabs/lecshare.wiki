@@ -29,9 +29,7 @@ Here’s what it looks like for students:
 
 
 ## Additional Details
-In the top left hand corner of this Figma prototype, there is a comment icon, click it to see the comments I have made on each piece of the mock up: https://www.figma.com/proto/5mq1w6hccVFKu3lER9oGkf/Lecshure?node-id=1%3A2&viewport=471%2C375%2C0.4123893678188324&scaling=min-zoom
 
-Some comments have links to code/designs that I like for each component. 
 
 MVP Definition:
 By the end of the semester, We should address these wants:
