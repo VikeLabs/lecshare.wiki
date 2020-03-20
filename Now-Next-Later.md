@@ -1,7 +1,8 @@
 # Now
 
 # Next
-
+## move off OTranscribe
+Make/use our own thing.
 # Later
 
 ## Transcript altering
