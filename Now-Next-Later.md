@@ -1,12 +1,12 @@
 # Now
 
 # Next
-## move off OTranscribe
-Make/use our own thing.
-# Later
-
 ## Transcript altering
 As a professor, I want the ability to edit the transcript produced by Lecshare before sharing it with my students. I want to do this from within the Lecshare application.
+
+# Later
+
+
 
 
 ## Social Learning / Chalkboard
