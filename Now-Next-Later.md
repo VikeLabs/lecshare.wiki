@@ -7,9 +7,13 @@ As a professor, I want the ability to edit the transcript produced by Lecshare b
 # Later
 
 
+## Collaborative practice quiz making
+
+As a student, I can create Q cards with other students in the class through a super simple interface.
 
 
-## Social Learning / Chalkboard
+## Social Chalkboard
+
 As a student, I want the ability to annotate, draw on, and comment on different sections of of the lecture transcripts.
 
 Comment
